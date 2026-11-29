@@ -7,15 +7,14 @@
 
 [resource]
 script = ExtResource("1_raxcg")
-description = "Grow 3 carrots and give them to George"
-reward = "Thank you for your helping out our farm. Take with you these seeds, they're going to be useful..."
+description = "Grow 3 carrots and give them to me, let's see your abilities..."
+reward = "Thank you for your helping out our farm! You're a good farmer. Here's 2 seeds you might need for yourself...I got more if you're willing to work!"
 given_seed = Dictionary[ExtResource("1_khy5m"), int]({
 ExtResource("2_8r24c"): 3
 })
 required_crop = Dictionary[ExtResource("1_khy5m"), int]({
 ExtResource("2_8r24c"): 3
 })
-reward_coins = 10
 reward_seed = Dictionary[ExtResource("1_khy5m"), int]({
 ExtResource("3_xkmyx"): 2
 })

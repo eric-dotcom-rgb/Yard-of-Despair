@@ -2,6 +2,8 @@ extends Area2D
 
 const SHOP_ROW_SCENE = preload("res://scenes/game world/shop crop rows.tscn")
 
+@onready var farmer_area = $"../farmer 1/Area2D"
+
 @onready var shop_side_borders: ColorRect = $"../hud/shop side borders"
 @onready var shop_window: TextureRect = $"../hud/shop side borders/shop window"
 @onready var xbutton: TextureButton = $"../hud/shop side borders/shop window/xbutton"
@@ -20,6 +22,9 @@ func _ready() -> void:
 	
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "player":
+		if farmer_area and farmer_area.current_mission_index < farmer_area.quests.size():
+			return
+		
 		open_shop()
 		
 func open_shop() -> void:

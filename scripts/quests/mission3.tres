@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="QuestData" format=3 uid="uid://csbwory2vt3bi"]
+
+[ext_resource type="Script" uid="uid://b8sggujbk6vtl" path="res://scripts/crops/CropData.gd" id="1_kjsyi"]
+[ext_resource type="Script" uid="uid://b1dxxp35iotkr" path="res://scripts/quests/QuestData.gd" id="2_c5un0"]
+[ext_resource type="Resource" uid="uid://c6ajoc0mxv0mm" path="res://scripts/crops/hotchilipeppers.tres" id="2_cafbp"]
+[ext_resource type="Resource" uid="uid://cq1boynjpkr06" path="res://scripts/crops/potatoes.tres" id="3_j16gh"]
+
+[resource]
+script = ExtResource("2_c5un0")
+title = "Mission 3°"
+description = "Here you are! I was searching for you, asking around...I need you to plant and give me these 2 hot chili peppers and 3 potatoes. Go go go!"
+reward = "Thank you a lot! This means so much to me! Oh, and, by the way...did you look around the map? There's a frog that told me you can buy seeds for coins!"
+given_seed = Dictionary[ExtResource("1_kjsyi"), int]({
+ExtResource("2_cafbp"): 2,
+ExtResource("3_j16gh"): 3
+})
+required_crop = Dictionary[ExtResource("1_kjsyi"), int]({
+ExtResource("2_cafbp"): 2,
+ExtResource("3_j16gh"): 3
+})
+reward_coins = 20
+metadata/_custom_type_script = "uid://b1dxxp35iotkr"

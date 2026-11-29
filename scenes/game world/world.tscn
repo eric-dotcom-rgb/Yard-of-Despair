@@ -72,16 +72,25 @@
 [ext_resource type="Resource" uid="uid://xj26dent056j" path="res://scripts/crops/pumpkin.tres" id="59_q3yj0"]
 [ext_resource type="FontFile" uid="uid://d28dphh1v0i6o" path="res://assets/font/BlockCraft.otf" id="61_7k31n"]
 [ext_resource type="Texture2D" uid="uid://vf0mrr7metcq" path="res://assets/shop window/shop page.png" id="61_aci2j"]
+[ext_resource type="Resource" uid="uid://dki168v3mnj8g" path="res://scripts/quests/mission2.tres" id="61_blo1m"]
 [ext_resource type="AudioStream" uid="uid://bpns3j7f1vj08" path="res://assets/sounds/coin.wav" id="62_0c1d2"]
 [ext_resource type="Texture2D" uid="uid://dqg5lplnvt467" path="res://assets/shop window/close button unpressed.png" id="62_2go03"]
+[ext_resource type="Resource" uid="uid://csbwory2vt3bi" path="res://scripts/quests/mission3.tres" id="62_sv85w"]
 [ext_resource type="Script" uid="uid://k57yl6f04elg" path="res://scripts/game world/shop.gd" id="62_u8x6f"]
 [ext_resource type="Texture2D" uid="uid://b1dh6rnau4mm1" path="res://assets/shop window/close button pressed.png" id="63_7k31n"]
+[ext_resource type="Resource" uid="uid://0c03ejenfpoc" path="res://scripts/quests/mission4.tres" id="63_cdr1d"]
 [ext_resource type="AudioStream" uid="uid://c43wg0hu5g776" path="res://assets/sounds/pickupCrop.wav" id="63_tvlpl"]
+[ext_resource type="Resource" uid="uid://c4pmd05sdjoog" path="res://scripts/quests/mission5.tres" id="64_3wpjt"]
 [ext_resource type="AudioStream" uid="uid://4wbjqmqae8sm" path="res://assets/sounds/crop bought.wav" id="64_d6ha7"]
 [ext_resource type="Texture2D" uid="uid://dtorkte52ci8e" path="res://assets/market window/market page.png" id="65_uk3wf"]
+[ext_resource type="Resource" uid="uid://bwnmp4uaps27a" path="res://scripts/quests/mission6.tres" id="65_yvxh0"]
 [ext_resource type="Texture2D" uid="uid://kdlrg2thw2yu" path="res://assets/market window/close button unpressed 2.png" id="66_0c1d2"]
+[ext_resource type="Resource" uid="uid://blelydjfos88w" path="res://scripts/quests/mission7.tres" id="66_cfrk0"]
 [ext_resource type="Script" uid="uid://c3diyhqe5rclw" path="res://scripts/game world/market.gd" id="66_t2ojb"]
+[ext_resource type="Resource" uid="uid://c1plewqrgoh8g" path="res://scripts/quests/mission8.tres" id="67_db50f"]
 [ext_resource type="Texture2D" uid="uid://cdeuckgt1i701" path="res://assets/market window/close button pressed 2.png" id="67_tvlpl"]
+[ext_resource type="Resource" uid="uid://cqepjs4i0p83u" path="res://scripts/quests/mission9.tres" id="68_xnb3r"]
+[ext_resource type="Resource" uid="uid://wffd5x14e6n1" path="res://scripts/quests/mission10.tres" id="69_3nchj"]
 [ext_resource type="Script" uid="uid://b2c0rc4w4du7y" path="res://scripts/game world/teleport.gd" id="73_hhcha"]
 [ext_resource type="Texture2D" uid="uid://deccrlbsaeun1" path="res://assets/blocks/elevated grass/grass elevated w flowers.png" id="74_o5ae5"]
 [ext_resource type="Texture2D" uid="uid://b0ndjcgvr54el" path="res://assets/blocks/elevated grass/grass elevated w flowers and rocks.png" id="75_qdg3k"]
@@ -957,7 +966,7 @@ position = Vector2(466, 122)
 
 [node name="Area2D" type="Area2D" parent="farmer 1" unique_id=1640522183]
 script = ExtResource("56_gaa0h")
-quests = Array[ExtResource("57_7byp7")]([ExtResource("58_d15uq")])
+quests = Array[ExtResource("57_7byp7")]([ExtResource("58_d15uq"), ExtResource("61_blo1m"), ExtResource("62_sv85w"), ExtResource("63_cdr1d"), ExtResource("64_3wpjt"), ExtResource("65_yvxh0"), ExtResource("66_cfrk0"), ExtResource("67_db50f"), ExtResource("68_xnb3r"), ExtResource("69_3nchj")])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="farmer 1/Area2D" unique_id=177241018]
 shape = SubResource("CircleShape2D_76q2l")
@@ -1179,6 +1188,7 @@ offset_bottom = 920.0
 theme_override_constants/separation = 5
 
 [node name="power ups borders" type="ColorRect" parent="hud" unique_id=257045660]
+visible = false
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -1229,7 +1239,6 @@ mouse_filter = 2
 color = Color(0, 0, 0, 0)
 
 [node name="Mission" type="TextureRect" parent="hud" unique_id=2003344675]
-visible = false
 offset_left = 629.0
 offset_top = 745.0
 offset_right = 1337.0
@@ -1250,14 +1259,14 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="MissionText" type="Label" parent="hud/Mission" unique_id=1141380197]
+custom_minimum_size = Vector2(3.915, 5.135)
 layout_mode = 1
 offset_left = 57.0
 offset_top = 110.0
 offset_right = 554.0
 offset_bottom = 251.0
 theme_override_fonts/font = ExtResource("61_7k31n")
-theme_override_font_sizes/font_size = 33
-text = "10"
+theme_override_font_sizes/font_size = 26
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3

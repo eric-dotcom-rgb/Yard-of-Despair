@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="QuestData" format=3 uid="uid://dki168v3mnj8g"]
+
+[ext_resource type="Script" uid="uid://b8sggujbk6vtl" path="res://scripts/crops/CropData.gd" id="1_e3krg"]
+[ext_resource type="Resource" uid="uid://xj26dent056j" path="res://scripts/crops/pumpkin.tres" id="2_gk32b"]
+[ext_resource type="Script" uid="uid://b1dxxp35iotkr" path="res://scripts/quests/QuestData.gd" id="2_nl2an"]
+[ext_resource type="Resource" uid="uid://d4dnvb0e7k3w5" path="res://scripts/crops/onion.tres" id="3_gk32b"]
+
+[resource]
+script = ExtResource("2_nl2an")
+title = "Mission 2°"
+description = "Now, you need to farm these 5 pumpkin seeds...they take a while, but I promise that it will be worth it! Now go, quick!"
+reward = "Well, it took a while, right? But, I really want to thank you for the work! Here's some money for bread and wine and 4 onion seeds. Take care!"
+given_seed = Dictionary[ExtResource("1_e3krg"), int]({
+ExtResource("2_gk32b"): 5
+})
+required_crop = Dictionary[ExtResource("1_e3krg"), int]({
+ExtResource("2_gk32b"): 5
+})
+reward_coins = 10
+reward_seed = Dictionary[ExtResource("1_e3krg"), int]({
+ExtResource("3_gk32b"): 4
+})
+metadata/_custom_type_script = "uid://b1dxxp35iotkr"

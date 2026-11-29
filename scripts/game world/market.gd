@@ -2,6 +2,8 @@ extends Area2D
 
 const MARKET_ROW_SCENE = preload("res://scenes/game world/market row.tscn")
 
+@onready var farmer_area = $"../farmer 1/Area2D"
+
 #collega i nodi a HUD
 @onready var market_overlay: ColorRect = $"../hud/market side borders"
 @onready var xbutton2: TextureButton = $"../hud/market side borders/market window/xbutton2"
@@ -21,6 +23,9 @@ func _ready() -> void:
 #controlla se il corpo è nell area per aprire finestra
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "player":
+		if farmer_area and farmer_area.current_mission_index < farmer_area.quests.size():
+			return
+		
 		market_overlay.visible = true
 
 #controlla se il giocatore esce per chiudere la finestra

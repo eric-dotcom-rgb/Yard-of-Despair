@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="QuestData" format=3 uid="uid://0c03ejenfpoc"]
+
+[ext_resource type="Script" uid="uid://b8sggujbk6vtl" path="res://scripts/crops/CropData.gd" id="1_rk7bu"]
+[ext_resource type="Resource" uid="uid://ck3rgqqecrqfp" path="res://scripts/crops/carrot.tres" id="2_tkofa"]
+[ext_resource type="Script" uid="uid://b1dxxp35iotkr" path="res://scripts/quests/QuestData.gd" id="2_ub3d7"]
+[ext_resource type="Resource" uid="uid://c6ajoc0mxv0mm" path="res://scripts/crops/hotchilipeppers.tres" id="3_77l8b"]
+[ext_resource type="Resource" uid="uid://d4dnvb0e7k3w5" path="res://scripts/crops/onion.tres" id="4_5b3xc"]
+[ext_resource type="Resource" uid="uid://xj26dent056j" path="res://scripts/crops/pumpkin.tres" id="5_8erob"]
+
+[resource]
+script = ExtResource("2_ub3d7")
+title = "Mission 4°"
+description = "Now, let's test you for real...grow me 4 carrots, 5 hot chili peppers, 2 onions and 1 pumpkin. And make it quick, please."
+reward = "Very, very, very impressive! I thought you lost yourself on the way to your farm! You know you could walk faster, right? Look for some upgrades! Be aware tho, they last only in the current session!"
+given_seed = Dictionary[ExtResource("1_rk7bu"), int]({
+ExtResource("2_tkofa"): 4,
+ExtResource("3_77l8b"): 5,
+ExtResource("4_5b3xc"): 2,
+ExtResource("5_8erob"): 1
+})
+required_crop = Dictionary[ExtResource("1_rk7bu"), int]({
+ExtResource("2_tkofa"): 4,
+ExtResource("3_77l8b"): 5,
+ExtResource("4_5b3xc"): 2,
+ExtResource("5_8erob"): 1
+})
+reward_coins = 50
+metadata/_custom_type_script = "uid://b1dxxp35iotkr"

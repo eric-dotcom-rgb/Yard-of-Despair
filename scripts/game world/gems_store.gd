@@ -4,6 +4,8 @@ const GEM_ROW_SCENE = preload("res://scenes/game world/gems store row.tscn")
 
 @export var gem_packs: Array[GemPackData] = []
 
+@onready var farmer_area = $"../farmer 1/Area2D"
+
 @onready var gems_overlay: ColorRect = $"../hud/gems store borders"
 @onready var xbutton: TextureButton = $"../hud/gems store borders/gems shop window/xbutton3"
 @onready var container: VBoxContainer = $"../hud/gems store borders/gems shop window/gems rows container"
@@ -20,6 +22,9 @@ func _ready() -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "player":
+		if farmer_area and farmer_area.current_mission_index < farmer_area.quests.size():
+			return
+		
 		gems_overlay.visible = true
 
 func _on_body_exited(body: Node2D) -> void:

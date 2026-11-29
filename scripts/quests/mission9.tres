@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="QuestData" format=3 uid="uid://cqepjs4i0p83u"]
+
+[ext_resource type="Script" uid="uid://b8sggujbk6vtl" path="res://scripts/crops/CropData.gd" id="1_1urjn"]
+[ext_resource type="Resource" uid="uid://ck3rgqqecrqfp" path="res://scripts/crops/carrot.tres" id="2_irbj2"]
+[ext_resource type="Script" uid="uid://b1dxxp35iotkr" path="res://scripts/quests/QuestData.gd" id="2_mwu8d"]
+[ext_resource type="Resource" uid="uid://c6ajoc0mxv0mm" path="res://scripts/crops/hotchilipeppers.tres" id="3_g7u33"]
+[ext_resource type="Resource" uid="uid://cq1boynjpkr06" path="res://scripts/crops/potatoes.tres" id="4_1kbhn"]
+
+[resource]
+script = ExtResource("2_mwu8d")
+title = "Mission 9°"
+description = "You can't escape the farm without even trying! Come on, you can do it! Listen, to pay you back for your help, I want to give you 1 emerald, but I need you to grow me 5 potatoes, 5 carrots and 5 chilis. Come on!"
+reward = "I thank you a lot for your help...here's your emerald! And, by the way, did you see your house!? Yes! You have a house! For the time you're staying, of course! You can enter it by going towards the entrance!"
+given_seed = Dictionary[ExtResource("1_1urjn"), int]({
+ExtResource("2_irbj2"): 5,
+ExtResource("3_g7u33"): 5,
+ExtResource("4_1kbhn"): 5
+})
+required_crop = Dictionary[ExtResource("1_1urjn"), int]({
+ExtResource("2_irbj2"): 5,
+ExtResource("3_g7u33"): 5,
+ExtResource("4_1kbhn"): 5
+})
+reward_emeralds = 1
+metadata/_custom_type_script = "uid://b1dxxp35iotkr"

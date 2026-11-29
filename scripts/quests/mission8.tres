@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="QuestData" format=3 uid="uid://c1plewqrgoh8g"]
+
+[ext_resource type="Script" uid="uid://b8sggujbk6vtl" path="res://scripts/crops/CropData.gd" id="1_es3qm"]
+[ext_resource type="Script" uid="uid://b1dxxp35iotkr" path="res://scripts/quests/QuestData.gd" id="2_12d17"]
+[ext_resource type="Resource" uid="uid://d4dnvb0e7k3w5" path="res://scripts/crops/onion.tres" id="2_aciio"]
+[ext_resource type="Resource" uid="uid://cq1boynjpkr06" path="res://scripts/crops/potatoes.tres" id="3_rj5af"]
+[ext_resource type="Resource" uid="uid://c6ajoc0mxv0mm" path="res://scripts/crops/hotchilipeppers.tres" id="4_5wke6"]
+
+[resource]
+script = ExtResource("2_12d17")
+title = "Mission 8°"
+description = "Oh, wait, I forgot you can't access the buildings! I'm a little old...it happens that I forgot things! You can access them once you finish all my 10 missions. Now, go plant and give me 4 onions!"
+reward = "Freshly farmed...just like old times! I miss when everybody had his own veggie garden. Now supermarkets exist and people don't care anymore! Here's some carrot seeds and coins..."
+given_seed = Dictionary[ExtResource("1_es3qm"), int]({
+ExtResource("2_aciio"): 4
+})
+required_crop = Dictionary[ExtResource("1_es3qm"), int]({
+ExtResource("2_aciio"): 4
+})
+reward_coins = 10
+reward_seed = Dictionary[ExtResource("1_es3qm"), int]({
+ExtResource("3_rj5af"): 2,
+ExtResource("4_5wke6"): 2
+})
+metadata/_custom_type_script = "uid://b1dxxp35iotkr"

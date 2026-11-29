@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="QuestData" format=3 uid="uid://blelydjfos88w"]
+
+[ext_resource type="Script" uid="uid://b8sggujbk6vtl" path="res://scripts/crops/CropData.gd" id="1_tp4d0"]
+[ext_resource type="Script" uid="uid://b1dxxp35iotkr" path="res://scripts/quests/QuestData.gd" id="2_d7ssj"]
+[ext_resource type="Resource" uid="uid://ck3rgqqecrqfp" path="res://scripts/crops/carrot.tres" id="2_e0ufi"]
+[ext_resource type="Resource" uid="uid://c6ajoc0mxv0mm" path="res://scripts/crops/hotchilipeppers.tres" id="3_h7fwr"]
+[ext_resource type="Resource" uid="uid://xj26dent056j" path="res://scripts/crops/pumpkin.tres" id="4_lw2dl"]
+
+[resource]
+script = ExtResource("2_d7ssj")
+title = "Mission 7°"
+description = "You're a good person! I don't see the bad that your parents told me about...maybe it's the city! They're always busy there! Plant me these 6 carrots and 7 chilis, Gang! Just joking!"
+reward = "Good, good...Here's 30 coins, just because I feel relaxed today. Aaaaaah... the fresh air, the clouds, the grass...The countryside! And 3 pumpkin seeds for you!"
+given_seed = Dictionary[ExtResource("1_tp4d0"), int]({
+ExtResource("2_e0ufi"): 6,
+ExtResource("3_h7fwr"): 7
+})
+required_crop = Dictionary[ExtResource("1_tp4d0"), int]({
+ExtResource("2_e0ufi"): 6,
+ExtResource("3_h7fwr"): 7
+})
+reward_coins = 30
+reward_seed = Dictionary[ExtResource("1_tp4d0"), int]({
+ExtResource("4_lw2dl"): 3
+})
+metadata/_custom_type_script = "uid://b1dxxp35iotkr"

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="QuestData" format=3 uid="uid://c4pmd05sdjoog"]
+
+[ext_resource type="Script" uid="uid://b8sggujbk6vtl" path="res://scripts/crops/CropData.gd" id="1_yo1x8"]
+[ext_resource type="Resource" uid="uid://cq1boynjpkr06" path="res://scripts/crops/potatoes.tres" id="2_83hjt"]
+[ext_resource type="Script" uid="uid://b1dxxp35iotkr" path="res://scripts/quests/QuestData.gd" id="2_agmy1"]
+[ext_resource type="Resource" uid="uid://d4dnvb0e7k3w5" path="res://scripts/crops/onion.tres" id="3_fscil"]
+
+[resource]
+script = ExtResource("2_agmy1")
+title = "Mission 5°"
+description = "I know you're tired, so, I'll ony ask to you to bring back to me 3 out of the 5 potatoes you need to farm now. With the 2 potatoes you could sell them! Or kepp them...if you really want!"
+reward = "Thank you! Now go walk around the map and explore the rest! Oh, and here's also 5 onion seeds, for you!"
+given_seed = Dictionary[ExtResource("1_yo1x8"), int]({
+ExtResource("2_83hjt"): 5
+})
+required_crop = Dictionary[ExtResource("1_yo1x8"), int]({
+ExtResource("2_83hjt"): 3
+})
+reward_coins = 12
+reward_seed = Dictionary[ExtResource("1_yo1x8"), int]({
+ExtResource("3_fscil"): 5
+})
+metadata/_custom_type_script = "uid://b1dxxp35iotkr"

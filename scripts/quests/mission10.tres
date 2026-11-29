@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="QuestData" format=3 uid="uid://wffd5x14e6n1"]
+
+[ext_resource type="Script" uid="uid://b8sggujbk6vtl" path="res://scripts/crops/CropData.gd" id="1_qt10f"]
+[ext_resource type="Resource" uid="uid://ck3rgqqecrqfp" path="res://scripts/crops/carrot.tres" id="2_7i41p"]
+[ext_resource type="Script" uid="uid://b1dxxp35iotkr" path="res://scripts/quests/QuestData.gd" id="2_synbv"]
+[ext_resource type="Resource" uid="uid://c6ajoc0mxv0mm" path="res://scripts/crops/hotchilipeppers.tres" id="3_8lckw"]
+[ext_resource type="Resource" uid="uid://d4dnvb0e7k3w5" path="res://scripts/crops/onion.tres" id="4_0ltbl"]
+[ext_resource type="Resource" uid="uid://cq1boynjpkr06" path="res://scripts/crops/potatoes.tres" id="5_v62fy"]
+[ext_resource type="Resource" uid="uid://xj26dent056j" path="res://scripts/crops/pumpkin.tres" id="6_11rlo"]
+
+[resource]
+script = ExtResource("2_synbv")
+title = "Mission 10°"
+description = "The last mission I give to you! Aren't you excited to go farm yourself the crops? I know, you can't think of anything but to go back home! For this last mission, you need to give to me 4 crops of each type!"
+reward = "Well, I think you can farm good enough! You didn't lose hope, which is rare in people like you! For the help, here's an emerald! You won't hear me after this mission, so...Good luck with everything!"
+given_seed = Dictionary[ExtResource("1_qt10f"), int]({
+ExtResource("2_7i41p"): 4,
+ExtResource("3_8lckw"): 4,
+ExtResource("4_0ltbl"): 4,
+ExtResource("5_v62fy"): 4,
+ExtResource("6_11rlo"): 4
+})
+required_crop = Dictionary[ExtResource("1_qt10f"), int]({
+ExtResource("2_7i41p"): 4,
+ExtResource("3_8lckw"): 4,
+ExtResource("4_0ltbl"): 4,
+ExtResource("5_v62fy"): 4,
+ExtResource("6_11rlo"): 4
+})
+reward_coins = 20
+reward_emeralds = 1
+metadata/_custom_type_script = "uid://b1dxxp35iotkr"

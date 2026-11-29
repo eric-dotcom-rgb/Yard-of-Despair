@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="QuestData" format=3 uid="uid://bwnmp4uaps27a"]
+
+[ext_resource type="Script" uid="uid://b8sggujbk6vtl" path="res://scripts/crops/CropData.gd" id="1_luxqq"]
+[ext_resource type="Resource" uid="uid://xj26dent056j" path="res://scripts/crops/pumpkin.tres" id="2_2jsbn"]
+[ext_resource type="Script" uid="uid://b1dxxp35iotkr" path="res://scripts/quests/QuestData.gd" id="2_077ur"]
+
+[resource]
+script = ExtResource("2_077ur")
+title = "Mission 6°"
+description = "Did you see that gate, past the market? It's a long time I don't really go out of this remote land...you come from the city, don't you? Look, if you plant me 8 pumpkins, you can get an emerald...deal?"
+reward = "Oh WoW! You've really done it! Amazing! Here's your emerald...don't spend it on dumb things tho! I can see from your eyes you want to go home already! The gate fee is 8 emeralds!!! Expensive!"
+given_seed = Dictionary[ExtResource("1_luxqq"), int]({
+ExtResource("2_2jsbn"): 8
+})
+required_crop = Dictionary[ExtResource("1_luxqq"), int]({
+ExtResource("2_2jsbn"): 8
+})
+reward_emeralds = 1
+metadata/_custom_type_script = "uid://b1dxxp35iotkr"
