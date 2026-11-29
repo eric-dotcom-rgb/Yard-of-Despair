@@ -48,7 +48,7 @@ func build_rows() -> void:
 		row.get_node("powerup icon").texture = item.icon_texture
 		
 		var cost_label: Label = row.get_node("cost")
-		var activate_btn: TextureButton = row.get_node("activate")
+		var activate_button: TextureButton = row.get_node("activate")
 		
 		var already_active: bool = false
 		
@@ -59,11 +59,11 @@ func build_rows() -> void:
 			
 		if already_active:
 			cost_label.text = "ON"
-			activate_btn.disabled = true
+			activate_button.disabled = true
 			row.modulate = Color(0.7, 0.7, 0.7, 1.0)
 		else:
 			cost_label.text = str(item.coin_cost)
-			activate_btn.pressed.connect(_on_activate_pressed.bind(item))
+			activate_button.pressed.connect(_on_activate_pressed.bind(item))
 
 func _on_activate_pressed(item: PowerUpData) -> void:
 	if hotbar.coins >= item.coin_cost:

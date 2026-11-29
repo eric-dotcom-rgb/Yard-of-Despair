@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="PowerUpData" format=3 uid="uid://byifkqo8h0trn"]
 
 [ext_resource type="Script" uid="uid://bld0o6knn4ckw" path="res://scripts/power ups/PowerUpData.gd" id="1_4pxe8"]
+[ext_resource type="Texture2D" uid="uid://djrseq4h0x7ar" path="res://assets/power ups window/walk faster icon.png" id="1_am8f1"]
 [ext_resource type="Texture2D" uid="uid://bxxtdvptqxvxa" path="res://assets/power ups window/row walk fast.png" id="1_x4j3i"]
 
 [resource]
@@ -8,4 +9,5 @@ script = ExtResource("1_4pxe8")
 type = 1
 coin_cost = 40
 row_texture = ExtResource("1_x4j3i")
+icon_texture = ExtResource("1_am8f1")
 metadata/_custom_type_script = "uid://bld0o6knn4ckw"

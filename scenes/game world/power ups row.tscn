@@ -14,9 +14,14 @@ expand_mode = 1
 stretch_mode = 6
 
 [node name="powerup icon" type="TextureRect" parent="." unique_id=37593362]
+custom_minimum_size = Vector2(16, 17)
 layout_mode = 1
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 46.0
+offset_top = 41.0
+offset_right = 88.0
+offset_bottom = 84.0
+expand_mode = 1
+stretch_mode = 5
 
 [node name="activate" type="TextureButton" parent="." unique_id=397345447]
 layout_mode = 1
