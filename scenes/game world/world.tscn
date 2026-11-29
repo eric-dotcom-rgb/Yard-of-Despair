@@ -47,7 +47,7 @@
 [ext_resource type="Texture2D" uid="uid://bqihqgp0s23tu" path="res://assets/blocks/soil blocks/soil w hot chili peppers.png" id="38_23iur"]
 [ext_resource type="Texture2D" uid="uid://nakkcanfieu7" path="res://assets/blocks/trees/tree.png" id="38_eexqo"]
 [ext_resource type="Texture2D" uid="uid://8osk72ifd51d" path="res://assets/blocks/soil blocks/soil w onion.png" id="39_6j5aq"]
-[ext_resource type="Texture2D" uid="uid://b31bk3xvajoay" path="res://assets/blocks/houses/player house.png" id="39_rg8x6"]
+[ext_resource type="Texture2D" uid="uid://b31bk3xvajoay" path="res://assets/blocks/buildings/player house.png" id="39_rg8x6"]
 [ext_resource type="Texture2D" uid="uid://co5lsagco13gm" path="res://assets/blocks/sky/sky gate.png" id="40_58xmm"]
 [ext_resource type="Texture2D" uid="uid://b8g7uj676bvu2" path="res://assets/blocks/soil blocks/soil w potatoes.png" id="40_gjff2"]
 [ext_resource type="PackedScene" uid="uid://dcuqe4xppn4wn" path="res://scenes/player/player.tscn" id="41_7byp7"]
@@ -57,11 +57,12 @@
 [ext_resource type="PackedScene" uid="uid://cxcufk2kej6fe" path="res://scenes/sprites/frog Ruby.tscn" id="44_v8f2d"]
 [ext_resource type="Script" uid="uid://b8sggujbk6vtl" path="res://scripts/crops/CropData.gd" id="46_xjx7w"]
 [ext_resource type="Resource" uid="uid://ck3rgqqecrqfp" path="res://scripts/crops/carrot.tres" id="47_f222t"]
-[ext_resource type="Texture2D" uid="uid://ia0cvxy0gf60" path="res://assets/blocks/houses/shop.png" id="47_vdpth"]
-[ext_resource type="Texture2D" uid="uid://kbjjlcutqk6a" path="res://assets/blocks/houses/market.png" id="48_o5ae5"]
+[ext_resource type="Texture2D" uid="uid://ia0cvxy0gf60" path="res://assets/blocks/buildings/shop.png" id="47_vdpth"]
+[ext_resource type="Texture2D" uid="uid://kbjjlcutqk6a" path="res://assets/blocks/buildings/market.png" id="48_o5ae5"]
 [ext_resource type="Texture2D" uid="uid://cgrhl83i6oahq" path="res://assets/inventory/inventory.png" id="48_qgw2r"]
 [ext_resource type="Script" uid="uid://bcwc2hch4p1gv" path="res://scripts/crops/hotbar.gd" id="49_htetq"]
-[ext_resource type="Texture2D" uid="uid://j18erq43gmcy" path="res://assets/blocks/houses/gems store.png" id="53_1n6mn"]
+[ext_resource type="Texture2D" uid="uid://j18erq43gmcy" path="res://assets/blocks/buildings/gems store.png" id="53_1n6mn"]
+[ext_resource type="Texture2D" uid="uid://duka77ckifwq0" path="res://assets/blocks/buildings/power ups.png" id="53_022mt"]
 [ext_resource type="Script" uid="uid://crbgdpx0xdvxa" path="res://scripts/farmer/farmer.gd" id="56_gaa0h"]
 [ext_resource type="Resource" uid="uid://c6ajoc0mxv0mm" path="res://scripts/crops/hotchilipeppers.tres" id="56_vdpth"]
 [ext_resource type="Script" uid="uid://b1dxxp35iotkr" path="res://scripts/quests/QuestData.gd" id="57_7byp7"]
@@ -90,9 +91,16 @@
 [ext_resource type="Texture2D" uid="uid://cwhq4luihgxds" path="res://assets/gems store window/close button unpressed.png" id="81_q0htt"]
 [ext_resource type="Texture2D" uid="uid://cv8gfmvvjwdnl" path="res://assets/emeralds/emeralds container.png" id="82_1n6mn"]
 [ext_resource type="Texture2D" uid="uid://dks2xgpy44e40" path="res://assets/gems store window/close button pressed.png" id="82_cokli"]
+[ext_resource type="Texture2D" uid="uid://dgx13v3i272b8" path="res://assets/power ups window/power ups page.png" id="84_uf5kt"]
+[ext_resource type="Texture2D" uid="uid://cwawfc1oyv2q8" path="res://assets/power ups window/close button unpressed.png" id="85_a60v1"]
+[ext_resource type="Texture2D" uid="uid://drea6qlt1v3fp" path="res://assets/power ups window/close button pressed.png" id="86_4mxed"]
 [ext_resource type="Script" uid="uid://cb527u20gxp4d" path="res://scripts/game world/gems_store.gd" id="88_q0htt"]
 [ext_resource type="Script" uid="uid://sl0xb3vh1vr" path="res://scripts/gems/GemPackData.gd" id="89_cokli"]
 [ext_resource type="Resource" uid="uid://bulx7inbhicyu" path="res://scripts/gems/emeralds.tres" id="90_ynh5q"]
+[ext_resource type="Script" uid="uid://80lmhpx8rfbx" path="res://scripts/game world/power_ups.gd" id="95_a60v1"]
+[ext_resource type="Script" uid="uid://bld0o6knn4ckw" path="res://scripts/power ups/PowerUpData.gd" id="96_gsk7n"]
+[ext_resource type="Resource" uid="uid://b76pypngi1pnd" path="res://scripts/power ups/double coins.tres" id="97_0wibu"]
+[ext_resource type="Resource" uid="uid://byifkqo8h0trn" path="res://scripts/power ups/walk faster.tres" id="98_ainw2"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_58xmm"]
 texture = ExtResource("3_h5tbp")
@@ -684,6 +692,82 @@ texture = ExtResource("48_o5ae5")
 4:7/0 = 0
 4:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(5.333334, -8, 2.666667, -1.333333, 0, 5.333334, -8, 5.333334, -8, -8)
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hmykj"]
+texture = ExtResource("53_022mt")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(1.333334, 6.666667, 8, 6.666667, 8, 8, 1.333334, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 6.666667, 8, 6.666667, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 6.666667, 8, 6.666667, 8, 8, -8, 8)
+3:0/0 = 0
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 6.666667, 8, 6.666667, 8, 8, -8, 8)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 6.666667, 8, 6.666667, 8, 8, -8, 8)
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 6.666667, 4, 6.666667, 4, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(1.333334, -8, 8, -8, 8, 8, 1.333334, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 4, -8, 5.333334, 8, -8, 8)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(1.333334, -8, 8, -8, 8, 8, 2.666667, 8)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 5.333334, -8, 8, 2.666667, 8, 8, -8, 8)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 2.666667, -6.6666665, 5.333334, -6.6666665, 8, -8, 8)
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(2.666667, -8, 8, -8, 8, 8, 8, 8)
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:3/0 = 0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:3/0 = 0
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:3/0 = 0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:3/0 = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -6.6666665, -8, -6.6666665, -4, -8, -4)
+0:4/0 = 0
+1:4/0 = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -2.6666665, -6.6666665, -2.6666665)
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -2.6666665, -8, -2.6666665)
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 0, -8, -2.6666665)
+4:4/0 = 0
+4:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 0, -8, 0)
+5:4/0 = 0
+5:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 0, -8, 0)
+6:4/0 = 0
+6:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 0, -8, 0)
+7:4/0 = 0
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v8f2d"]
 texture = ExtResource("53_1n6mn")
 0:0/0 = 0
@@ -763,6 +847,7 @@ sources/0 = SubResource("TileSetAtlasSource_e6ckp")
 sources/1 = SubResource("TileSetAtlasSource_7k31n")
 sources/2 = SubResource("TileSetAtlasSource_qdg3k")
 sources/4 = SubResource("TileSetAtlasSource_v8f2d")
+sources/3 = SubResource("TileSetAtlasSource_hmykj")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mvg0v"]
 texture = ExtResource("40_58xmm")
@@ -784,6 +869,9 @@ size = Vector2(12, 26)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u5qn5"]
 size = Vector2(27, 11)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_65pfw"]
+size = Vector2(30, 10)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3okhi"]
 size = Vector2(31, 31)
@@ -853,7 +941,7 @@ tile_set = SubResource("TileSet_bpt64")
 
 [node name="buildings" type="TileMapLayer" parent="tiles" unique_id=1852971809]
 y_sort_enabled = true
-tile_map_data = PackedByteArray("AAArAAsAAAAAAAAAAAArAAwAAAAAAAEAAAArAA0AAAAAAAIAAAArAA4AAAAAAAMAAAArAA8AAAAAAAQAAAAsAAsAAAABAAAAAAAsAAwAAAABAAEAAAAsAA0AAAABAAIAAAAsAA4AAAABAAMAAAAsAA8AAAABAAQAAAAtAAsAAAACAAAAAAAtAAwAAAACAAEAAAAtAA0AAAACAAIAAAAtAA4AAAACAAMAAAAtAA8AAAACAAQAAAAuAAsAAAADAAAAAAAuAAwAAAADAAEAAAAuAA0AAAADAAIAAAAuAA4AAAADAAMAAAAuAA8AAAADAAQAAAAvAAsAAAAEAAAAAAAvAAwAAAAEAAEAAAAvAA0AAAAEAAIAAAAvAA4AAAAEAAMAAAAvAA8AAAAEAAQAAAAwAAsAAAAFAAAAAAAwAAwAAAAFAAEAAAAwAA0AAAAFAAIAAAAwAA4AAAAFAAMAAAAwAA8AAAAFAAQAAAAxAAsAAAAGAAAAAAAxAAwAAAAGAAEAAAAxAA0AAAAGAAIAAAAxAA4AAAAGAAMAAAAxAA8AAAAGAAQAAAAyAAsAAAAHAAAAAAAyAAwAAAAHAAEAAAAyAA0AAAAHAAIAAAAyAA4AAAAHAAMAAAAyAA8AAAAHAAQAAAArABAAAAAAAAUAAAAsABAAAAABAAUAAAAtABAAAAACAAUAAAAuABAAAAADAAUAAAAvABAAAAAEAAUAAAAwABAAAAAFAAUAAAAxABAAAAAGAAUAAAAyABAAAAAHAAUAAAAzAAsAAAAIAAAAAAAzAAwAAAAIAAEAAAAzAA0AAAAIAAIAAAAzAA4AAAAIAAMAAAAzAA8AAAAIAAQAAAAzABAAAAAIAAUAAABHAA0AAQAAAAQAAABHAAwAAQAAAAMAAABHAAsAAQAAAAIAAABHAAoAAQAAAAEAAABHAAkAAQAAAAAAAABIAA0AAQABAAQAAABIAAwAAQABAAMAAABIAAsAAQABAAIAAABIAAoAAQABAAEAAABIAAkAAQABAAAAAABJAA0AAQACAAQAAABJAAwAAQACAAMAAABJAAsAAQACAAIAAABJAAoAAQACAAEAAABJAAkAAQACAAAAAABKAA0AAQADAAQAAABKAAwAAQADAAMAAABKAAsAAQADAAIAAABKAAoAAQADAAEAAABKAAkAAQADAAAAAABLAA0AAQAEAAQAAABLAAwAAQAEAAMAAABLAAsAAQAEAAIAAABLAAoAAQAEAAEAAABLAAkAAQAEAAAAAABMAA0AAQAFAAQAAABMAAwAAQAFAAMAAABMAAsAAQAFAAIAAABMAAoAAQAFAAEAAABMAAkAAQAFAAAAAABNAA0AAQAGAAQAAABNAAwAAQAGAAMAAABNAAsAAQAGAAIAAABNAAoAAQAGAAEAAABNAAkAAQAGAAAAAABOAA0AAQAHAAQAAABOAAwAAQAHAAMAAABOAAsAAQAHAAIAAABOAAoAAQAHAAEAAABOAAkAAQAHAAAAAABOAA8AAgAAAAAAAABOABAAAgAAAAEAAABOABEAAgAAAAIAAABOABIAAgAAAAMAAABOABMAAgAAAAQAAABOABQAAgAAAAUAAABOABUAAgAAAAYAAABOABYAAgAAAAcAAABPAA8AAgABAAAAAABPABAAAgABAAEAAABPABEAAgABAAIAAABPABIAAgABAAMAAABPABMAAgABAAQAAABPABQAAgABAAUAAABPABUAAgABAAYAAABPABYAAgABAAcAAABQAA8AAgACAAAAAABQABAAAgACAAEAAABQABEAAgACAAIAAABQABIAAgACAAMAAABQABMAAgACAAQAAABQABQAAgACAAUAAABQABUAAgACAAYAAABQABYAAgACAAcAAABRAA8AAgADAAAAAABRABAAAgADAAEAAABRABEAAgADAAIAAABRABIAAgADAAMAAABRABMAAgADAAQAAABRABQAAgADAAUAAABRABUAAgADAAYAAABRABYAAgADAAcAAABSAA8AAgAEAAAAAABSABAAAgAEAAEAAABSABEAAgAEAAIAAABSABIAAgAEAAMAAABSABMAAgAEAAQAAABSABQAAgAEAAUAAABSABUAAgAEAAYAAABSABYAAgAEAAcAAAASAAMABAAAAAAAAAASAAQABAAAAAEAAAASAAUABAAAAAIAAAASAAYABAAAAAMAAAASAAcABAAAAAQAAAATAAMABAABAAAAAAATAAQABAABAAEAAAATAAUABAABAAIAAAATAAYABAABAAMAAAATAAcABAABAAQAAAAUAAMABAACAAAAAAAUAAQABAACAAEAAAAUAAUABAACAAIAAAAUAAYABAACAAMAAAAUAAcABAACAAQAAAAVAAMABAADAAAAAAAVAAQABAADAAEAAAAVAAUABAADAAIAAAAVAAYABAADAAMAAAAVAAcABAADAAQAAAAWAAMABAAEAAAAAAAWAAQABAAEAAEAAAAWAAUABAAEAAIAAAAWAAYABAAEAAMAAAAWAAcABAAEAAQAAAAXAAMABAAFAAAAAAAXAAQABAAFAAEAAAAXAAUABAAFAAIAAAAXAAYABAAFAAMAAAAXAAcABAAFAAQAAAAYAAMABAAGAAAAAAAYAAQABAAGAAEAAAAYAAUABAAGAAIAAAAYAAYABAAGAAMAAAAYAAcABAAGAAQAAAAZAAMABAAHAAAAAAAZAAQABAAHAAEAAAAZAAUABAAHAAIAAAAZAAYABAAHAAMAAAAZAAcABAAHAAQAAAA=")
+tile_map_data = PackedByteArray("AAArAAsAAAAAAAAAAAArAAwAAAAAAAEAAAArAA0AAAAAAAIAAAArAA4AAAAAAAMAAAArAA8AAAAAAAQAAAAsAAsAAAABAAAAAAAsAAwAAAABAAEAAAAsAA0AAAABAAIAAAAsAA4AAAABAAMAAAAsAA8AAAABAAQAAAAtAAsAAAACAAAAAAAtAAwAAAACAAEAAAAtAA0AAAACAAIAAAAtAA4AAAACAAMAAAAtAA8AAAACAAQAAAAuAAsAAAADAAAAAAAuAAwAAAADAAEAAAAuAA0AAAADAAIAAAAuAA4AAAADAAMAAAAuAA8AAAADAAQAAAAvAAsAAAAEAAAAAAAvAAwAAAAEAAEAAAAvAA0AAAAEAAIAAAAvAA4AAAAEAAMAAAAvAA8AAAAEAAQAAAAwAAsAAAAFAAAAAAAwAAwAAAAFAAEAAAAwAA0AAAAFAAIAAAAwAA4AAAAFAAMAAAAwAA8AAAAFAAQAAAAxAAsAAAAGAAAAAAAxAAwAAAAGAAEAAAAxAA0AAAAGAAIAAAAxAA4AAAAGAAMAAAAxAA8AAAAGAAQAAAAyAAsAAAAHAAAAAAAyAAwAAAAHAAEAAAAyAA0AAAAHAAIAAAAyAA4AAAAHAAMAAAAyAA8AAAAHAAQAAAArABAAAAAAAAUAAAAsABAAAAABAAUAAAAtABAAAAACAAUAAAAuABAAAAADAAUAAAAvABAAAAAEAAUAAAAwABAAAAAFAAUAAAAxABAAAAAGAAUAAAAyABAAAAAHAAUAAAAzAAsAAAAIAAAAAAAzAAwAAAAIAAEAAAAzAA0AAAAIAAIAAAAzAA4AAAAIAAMAAAAzAA8AAAAIAAQAAAAzABAAAAAIAAUAAABHAA0AAQAAAAQAAABHAAwAAQAAAAMAAABHAAsAAQAAAAIAAABHAAoAAQAAAAEAAABHAAkAAQAAAAAAAABIAA0AAQABAAQAAABIAAwAAQABAAMAAABIAAsAAQABAAIAAABIAAoAAQABAAEAAABIAAkAAQABAAAAAABJAA0AAQACAAQAAABJAAwAAQACAAMAAABJAAsAAQACAAIAAABJAAoAAQACAAEAAABJAAkAAQACAAAAAABKAA0AAQADAAQAAABKAAwAAQADAAMAAABKAAsAAQADAAIAAABKAAoAAQADAAEAAABKAAkAAQADAAAAAABLAA0AAQAEAAQAAABLAAwAAQAEAAMAAABLAAsAAQAEAAIAAABLAAoAAQAEAAEAAABLAAkAAQAEAAAAAABMAA0AAQAFAAQAAABMAAwAAQAFAAMAAABMAAsAAQAFAAIAAABMAAoAAQAFAAEAAABMAAkAAQAFAAAAAABNAA0AAQAGAAQAAABNAAwAAQAGAAMAAABNAAsAAQAGAAIAAABNAAoAAQAGAAEAAABNAAkAAQAGAAAAAABOAA0AAQAHAAQAAABOAAwAAQAHAAMAAABOAAsAAQAHAAIAAABOAAoAAQAHAAEAAABOAAkAAQAHAAAAAABOAA8AAgAAAAAAAABOABAAAgAAAAEAAABOABEAAgAAAAIAAABOABIAAgAAAAMAAABOABMAAgAAAAQAAABOABQAAgAAAAUAAABOABUAAgAAAAYAAABOABYAAgAAAAcAAABPAA8AAgABAAAAAABPABAAAgABAAEAAABPABEAAgABAAIAAABPABIAAgABAAMAAABPABMAAgABAAQAAABPABQAAgABAAUAAABPABUAAgABAAYAAABPABYAAgABAAcAAABQAA8AAgACAAAAAABQABAAAgACAAEAAABQABEAAgACAAIAAABQABIAAgACAAMAAABQABMAAgACAAQAAABQABQAAgACAAUAAABQABUAAgACAAYAAABQABYAAgACAAcAAABRAA8AAgADAAAAAABRABAAAgADAAEAAABRABEAAgADAAIAAABRABIAAgADAAMAAABRABMAAgADAAQAAABRABQAAgADAAUAAABRABUAAgADAAYAAABRABYAAgADAAcAAABSAA8AAgAEAAAAAABSABAAAgAEAAEAAABSABEAAgAEAAIAAABSABIAAgAEAAMAAABSABMAAgAEAAQAAABSABQAAgAEAAUAAABSABUAAgAEAAYAAABSABYAAgAEAAcAAAASAAMABAAAAAAAAAASAAQABAAAAAEAAAASAAUABAAAAAIAAAASAAYABAAAAAMAAAASAAcABAAAAAQAAAATAAMABAABAAAAAAATAAQABAABAAEAAAATAAUABAABAAIAAAATAAYABAABAAMAAAATAAcABAABAAQAAAAUAAMABAACAAAAAAAUAAQABAACAAEAAAAUAAUABAACAAIAAAAUAAYABAACAAMAAAAUAAcABAACAAQAAAAVAAMABAADAAAAAAAVAAQABAADAAEAAAAVAAUABAADAAIAAAAVAAYABAADAAMAAAAVAAcABAADAAQAAAAWAAMABAAEAAAAAAAWAAQABAAEAAEAAAAWAAUABAAEAAIAAAAWAAYABAAEAAMAAAAWAAcABAAEAAQAAAAXAAMABAAFAAAAAAAXAAQABAAFAAEAAAAXAAUABAAFAAIAAAAXAAYABAAFAAMAAAAXAAcABAAFAAQAAAAYAAMABAAGAAAAAAAYAAQABAAGAAEAAAAYAAUABAAGAAIAAAAYAAYABAAGAAMAAAAYAAcABAAGAAQAAAAZAAMABAAHAAAAAAAZAAQABAAHAAEAAAAZAAUABAAHAAIAAAAZAAYABAAHAAMAAAAZAAcABAAHAAQAAAAeAAEAAwAAAAAAAAAeAAIAAwAAAAEAAAAeAAMAAwAAAAIAAAAeAAQAAwAAAAMAAAAeAAUAAwAAAAQAAAAfAAEAAwABAAAAAAAfAAIAAwABAAEAAAAfAAMAAwABAAIAAAAfAAQAAwABAAMAAAAfAAUAAwABAAQAAAAgAAEAAwACAAAAAAAgAAIAAwACAAEAAAAgAAMAAwACAAIAAAAgAAQAAwACAAMAAAAgAAUAAwACAAQAAAAhAAEAAwADAAAAAAAhAAIAAwADAAEAAAAhAAMAAwADAAIAAAAhAAQAAwADAAMAAAAhAAUAAwADAAQAAAAiAAEAAwAEAAAAAAAiAAIAAwAEAAEAAAAiAAMAAwAEAAIAAAAiAAQAAwAEAAMAAAAiAAUAAwAEAAQAAAAjAAEAAwAFAAAAAAAjAAIAAwAFAAEAAAAjAAMAAwAFAAIAAAAjAAQAAwAFAAMAAAAjAAUAAwAFAAQAAAAkAAEAAwAGAAAAAAAkAAIAAwAGAAEAAAAkAAMAAwAGAAIAAAAkAAQAAwAGAAMAAAAkAAUAAwAGAAQAAAAlAAMAAwAHAAIAAAAlAAQAAwAHAAMAAAAlAAUAAwAHAAQAAAA=")
 tile_set = SubResource("TileSet_7bi7l")
 y_sort_origin = 1
 
@@ -1047,6 +1135,7 @@ offset_bottom = 1004.0
 theme_override_constants/separation = 5
 
 [node name="gems store borders" type="ColorRect" parent="hud" unique_id=967778612]
+visible = false
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -1087,6 +1176,46 @@ offset_left = 27.0
 offset_top = 120.0
 offset_right = 707.0
 offset_bottom = 920.0
+theme_override_constants/separation = 5
+
+[node name="power ups borders" type="ColorRect" parent="hud" unique_id=257045660]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.8901961)
+
+[node name="power ups window" type="TextureRect" parent="hud/power ups borders" unique_id=2090747167]
+custom_minimum_size = Vector2(680, 800)
+layout_mode = 1
+offset_left = 592.0
+offset_top = 58.0
+offset_right = 1341.0
+offset_bottom = 1025.0
+texture = ExtResource("84_uf5kt")
+stretch_mode = 4
+
+[node name="close button" type="TextureButton" parent="hud/power ups borders/power ups window" unique_id=2100799494]
+layout_mode = 1
+offset_left = 658.0
+offset_top = 19.0
+offset_right = 726.0
+offset_bottom = 78.0
+texture_normal = ExtResource("85_a60v1")
+texture_pressed = ExtResource("86_4mxed")
+texture_hover = ExtResource("85_a60v1")
+texture_disabled = ExtResource("85_a60v1")
+texture_focused = ExtResource("85_a60v1")
+stretch_mode = 5
+
+[node name="power ups row container" type="VBoxContainer" parent="hud/power ups borders/power ups window" unique_id=916441752]
+custom_minimum_size = Vector2(680, 800)
+layout_mode = 1
+offset_left = 35.0
+offset_top = 127.0
+offset_right = 715.0
+offset_bottom = 927.0
 theme_override_constants/separation = 5
 
 [node name="portal transition" type="ColorRect" parent="hud" unique_id=168187544]
@@ -1213,6 +1342,15 @@ gem_packs = Array[ExtResource("89_cokli")]([ExtResource("90_ynh5q")])
 z_index = 1
 position = Vector2(362, 122)
 shape = SubResource("RectangleShape2D_u5qn5")
+
+[node name="power ups" type="Area2D" parent="." unique_id=1089532636]
+script = ExtResource("95_a60v1")
+power_ups = Array[ExtResource("96_gsk7n")]([ExtResource("97_0wibu"), ExtResource("98_ainw2")])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="power ups" unique_id=1797745396]
+top_level = true
+position = Vector2(522, 91)
+shape = SubResource("RectangleShape2D_65pfw")
 
 [node name="teleports" type="Node2D" parent="." unique_id=1388293172]
 

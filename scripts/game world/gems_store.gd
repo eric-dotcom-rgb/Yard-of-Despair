@@ -43,15 +43,15 @@ func build_gem_rows() -> void:
 		if pack.row_texture != null:
 			row.texture = pack.row_texture
 		
-		row.get_node("price").text = str(pack.coin_price)
+		row.get_node("price").text = str(pack.emerald_price)
 		
 		var purchase_button: TextureButton = row.get_node("purchase")
 		purchase_button.pressed.connect(_on_purchase_pressed.bind(pack))
 		
 
 func _on_purchase_pressed(pack: GemPackData) -> void:
-		if hotbar.coins >= pack.coin_price:
-			hotbar.coins -= pack.coin_price
+		if hotbar.coins >= pack.coin_cost:
+			hotbar.coins -= pack.coin_cost
 			hotbar.emeralds += pack.emerald_amount
 			hotbar.play_coin_sound()
 			hotbar.update_ui()

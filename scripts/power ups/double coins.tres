@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="PowerUpData" format=3 uid="uid://b76pypngi1pnd"]
+
+[ext_resource type="Script" uid="uid://bld0o6knn4ckw" path="res://scripts/power ups/PowerUpData.gd" id="1_t5ard"]
+[ext_resource type="Texture2D" uid="uid://dh34nr4kb8m6q" path="res://assets/power ups window/row double coins.png" id="1_xrirn"]
+
+[resource]
+script = ExtResource("1_t5ard")
+coin_cost = 50
+row_texture = ExtResource("1_xrirn")
+metadata/_custom_type_script = "uid://bld0o6knn4ckw"

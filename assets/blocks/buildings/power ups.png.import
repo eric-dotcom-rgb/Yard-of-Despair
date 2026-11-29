@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://j18erq43gmcy"
-path="res://.godot/imported/gems store.png-8a131467637dac188367e3ed511bda43.ctex"
+uid="uid://duka77ckifwq0"
+path="res://.godot/imported/power ups.png-6647183c8ad9ab4031fd1e4a94b0182f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/blocks/houses/gems store.png"
-dest_files=["res://.godot/imported/gems store.png-8a131467637dac188367e3ed511bda43.ctex"]
+source_file="res://assets/blocks/buildings/power ups.png"
+dest_files=["res://.godot/imported/power ups.png-6647183c8ad9ab4031fd1e4a94b0182f.ctex"]
 
 [params]
 

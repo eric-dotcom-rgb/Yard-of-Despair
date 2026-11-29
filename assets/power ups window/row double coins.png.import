@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://kbjjlcutqk6a"
-path="res://.godot/imported/market.png-9d259ea643a82570f6df6f616362451c.ctex"
+uid="uid://dh34nr4kb8m6q"
+path="res://.godot/imported/row double coins.png-36d47249e0cec98c65a065fbbe029378.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/blocks/houses/market.png"
-dest_files=["res://.godot/imported/market.png-9d259ea643a82570f6df6f616362451c.ctex"]
+source_file="res://assets/power ups window/row double coins.png"
+dest_files=["res://.godot/imported/row double coins.png-36d47249e0cec98c65a065fbbe029378.ctex"]
 
 [params]
 

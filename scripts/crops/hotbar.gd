@@ -5,6 +5,7 @@ var selected_index: int = 0         #slot selezionato
 var items: Dictionary = {}          #magazzino della memoria in cui son salvati i parametri degli ortaggi
 var coins: int = 0          #memorizza le monete
 var emeralds: int = 0      #smeraldi per uscire
+var double_coins_active: bool = false  #in modo da nn attivarlo quando inizia gioco per sicurezza
 
 #variabili collegate a hotbar
 @onready var crop_icon: TextureRect = $"crop icon"
@@ -95,7 +96,8 @@ func add_seed_amount(crop:CropData, amount: int) -> void:
 func sell_one_crop(crop: CropData) -> void:
 	if items.has(crop) and items[crop]["harvested"] > 0:
 		items[crop]["harvested"] -= 1
-		coins += crop.sell_price
+		var multiplier: int = 2 if double_coins_active else 1
+		coins += crop.sell_price * multiplier
 		play_coin_sound()
 		update_ui()
 
@@ -103,7 +105,8 @@ func sell_one_crop(crop: CropData) -> void:
 func sell_all_crop(crop: CropData) -> void:
 	if items.has(crop) and items[crop]["harvested"] > 0:
 		var amount: int = items[crop]["harvested"]
-		coins += amount * crop.sell_price
+		var multiplier: int = 2 if double_coins_active else 1
+		coins += amount * crop.sell_price * multiplier
 		items[crop]["harvested"] = 0
 		play_coin_sound()
 		update_ui()
