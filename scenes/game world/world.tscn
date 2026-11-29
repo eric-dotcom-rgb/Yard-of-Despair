@@ -110,6 +110,7 @@
 [ext_resource type="Script" uid="uid://bld0o6knn4ckw" path="res://scripts/power ups/PowerUpData.gd" id="96_gsk7n"]
 [ext_resource type="Resource" uid="uid://b76pypngi1pnd" path="res://scripts/power ups/double coins.tres" id="97_0wibu"]
 [ext_resource type="Resource" uid="uid://byifkqo8h0trn" path="res://scripts/power ups/walk faster.tres" id="98_ainw2"]
+[ext_resource type="Script" uid="uid://bj7cpqs7nt7hm" path="res://scripts/gate fee/gate_fee.gd" id="111_sv85w"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_58xmm"]
 texture = ExtResource("3_h5tbp")
@@ -870,6 +871,9 @@ sources/0 = SubResource("TileSetAtlasSource_mvg0v")
 [sub_resource type="CircleShape2D" id="CircleShape2D_76q2l"]
 radius = 19.026299
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_76q2l"]
+bg_color = Color(0.20392157, 0.20392157, 0.20392157, 1)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_76q2l"]
 size = Vector2(40, 9)
 
@@ -907,6 +911,9 @@ sources/2 = SubResource("TileSetAtlasSource_h5tbp")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1rqrj"]
 size = Vector2(8, 39)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cdr1d"]
+radius = 29.0
 
 [node name="world" type="Node2D" unique_id=733376984]
 y_sort_enabled = true
@@ -1065,6 +1072,147 @@ stream = ExtResource("63_tvlpl")
 
 [node name="crop bought sound" type="AudioStreamPlayer" parent="hud/hotbar" unique_id=847667460]
 stream = ExtResource("64_d6ha7")
+
+[node name="emeralds" type="TextureRect" parent="hud" unique_id=1887379063]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -294.0
+offset_top = -127.0
+offset_right = -12.0
+offset_bottom = -12.0
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("82_1n6mn")
+stretch_mode = 4
+
+[node name="emeralds num" type="Label" parent="hud/emeralds" unique_id=1977964295]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -142.0
+offset_top = -64.0
+offset_right = -79.0
+offset_bottom = -16.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.15030217, 0.59918314, 6.160736e-06, 1)
+theme_override_fonts/font = ExtResource("61_7k31n")
+theme_override_font_sizes/font_size = 48
+text = "10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Mission" type="TextureRect" parent="hud" unique_id=2003344675]
+offset_left = 629.0
+offset_top = 745.0
+offset_right = 1337.0
+offset_bottom = 1039.0
+texture = ExtResource("77_eexqo")
+stretch_mode = 4
+
+[node name="Title" type="Label" parent="hud/Mission" unique_id=1691630412]
+layout_mode = 1
+offset_left = 44.0
+offset_top = 29.0
+offset_right = 424.0
+offset_bottom = 83.0
+theme_override_fonts/font = ExtResource("61_7k31n")
+theme_override_font_sizes/font_size = 35
+text = "10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MissionText" type="Label" parent="hud/Mission" unique_id=1141380197]
+custom_minimum_size = Vector2(3.915, 5.135)
+layout_mode = 1
+offset_left = 57.0
+offset_top = 110.0
+offset_right = 554.0
+offset_bottom = 251.0
+theme_override_fonts/font = ExtResource("61_7k31n")
+theme_override_font_sizes/font_size = 26
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ActionButton" type="TextureButton" parent="hud/Mission" unique_id=206945333]
+layout_mode = 1
+offset_left = 489.0
+offset_top = 26.0
+offset_right = 683.0
+offset_bottom = 87.0
+texture_normal = ExtResource("78_rg8x6")
+texture_pressed = ExtResource("78_rg8x6")
+texture_hover = ExtResource("78_rg8x6")
+texture_disabled = ExtResource("78_rg8x6")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="hud/Mission/ActionButton" unique_id=941654566]
+layout_mode = 1
+offset_left = 5.0
+offset_top = 3.0
+offset_right = 190.0
+offset_bottom = 54.0
+theme_override_fonts/font = ExtResource("61_7k31n")
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="gate fee" type="Panel" parent="hud" unique_id=183710074]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -367.0
+offset_top = -134.5
+offset_right = 367.0
+offset_bottom = 134.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_76q2l")
+
+[node name="text" type="Label" parent="hud/gate fee" unique_id=1843314631]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 58.5
+offset_right = 735.0
+offset_bottom = 145.5
+theme_override_fonts/font = ExtResource("61_7k31n")
+theme_override_font_sizes/font_size = 41
+text = "Pay 8 emeralds and return to your home to your parents to ask them forgiveness"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="pay" type="Button" parent="hud/gate fee" unique_id=1851841008]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 0
+offset_left = 134.0
+offset_top = 192.5
+offset_right = 234.0
+offset_bottom = 242.5
+theme_override_fonts/font = ExtResource("61_7k31n")
+theme_override_font_sizes/font_size = 40
+text = "PAY"
+
+[node name="cancel" type="Button" parent="hud/gate fee" unique_id=1092228623]
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 0
+offset_left = 467.0
+offset_top = 192.5
+offset_right = 617.0
+offset_bottom = 242.5
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("61_7k31n")
+theme_override_font_sizes/font_size = 40
+text = "CANCEL"
 
 [node name="shop side borders" type="ColorRect" parent="hud" unique_id=387137883]
 visible = false
@@ -1238,96 +1386,71 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 0)
 
-[node name="Mission" type="TextureRect" parent="hud" unique_id=2003344675]
-offset_left = 629.0
-offset_top = 745.0
-offset_right = 1337.0
-offset_bottom = 1039.0
-texture = ExtResource("77_eexqo")
-stretch_mode = 4
+[node name="ending screen" type="ColorRect" parent="hud" unique_id=1552765308]
+process_mode = 3
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
 
-[node name="Title" type="Label" parent="hud/Mission" unique_id=1691630412]
+[node name="ending text" type="Label" parent="hud/ending screen" unique_id=9416201]
+custom_minimum_size = Vector2(900, 500)
 layout_mode = 1
-offset_left = 44.0
-offset_top = 29.0
-offset_right = 424.0
-offset_bottom = 83.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -231.0
+offset_right = 400.0
+offset_bottom = -31.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_fonts/font = ExtResource("61_7k31n")
-theme_override_font_sizes/font_size = 35
-text = "10"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="MissionText" type="Label" parent="hud/Mission" unique_id=1141380197]
-custom_minimum_size = Vector2(3.915, 5.135)
-layout_mode = 1
-offset_left = 57.0
-offset_top = 110.0
-offset_right = 554.0
-offset_bottom = 251.0
-theme_override_fonts/font = ExtResource("61_7k31n")
-theme_override_font_sizes/font_size = 26
+theme_override_font_sizes/font_size = 40
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
 
-[node name="ActionButton" type="TextureButton" parent="hud/Mission" unique_id=206945333]
+[node name="action button" type="Button" parent="hud/ending screen" unique_id=1480730960]
+custom_minimum_size = Vector2(800, 170)
 layout_mode = 1
-offset_left = 489.0
-offset_top = 26.0
-offset_right = 683.0
-offset_bottom = 87.0
-texture_normal = ExtResource("78_rg8x6")
-texture_pressed = ExtResource("78_rg8x6")
-texture_hover = ExtResource("78_rg8x6")
-texture_disabled = ExtResource("78_rg8x6")
-stretch_mode = 4
-
-[node name="Label" type="Label" parent="hud/Mission/ActionButton" unique_id=941654566]
-layout_mode = 1
-offset_left = 5.0
-offset_top = 3.0
-offset_right = 190.0
-offset_bottom = 54.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -878.0
+offset_top = 289.0
+offset_right = -78.0
+offset_bottom = 459.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_fonts/font = ExtResource("61_7k31n")
-theme_override_font_sizes/font_size = 20
-horizontal_alignment = 1
-vertical_alignment = 1
+theme_override_font_sizes/font_size = 100
+text = "RETURN TO FARM"
 
-[node name="emeralds" type="TextureRect" parent="hud" unique_id=1887379063]
-anchors_preset = 3
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -294.0
-offset_top = -127.0
-offset_right = -12.0
-offset_bottom = -12.0
-grow_horizontal = 0
-grow_vertical = 0
-texture = ExtResource("82_1n6mn")
-stretch_mode = 4
-
-[node name="emeralds num" type="Label" parent="hud/emeralds" unique_id=1977964295]
+[node name="exit" type="Button" parent="hud/ending screen" unique_id=999424080]
+custom_minimum_size = Vector2(800, 170)
 layout_mode = 1
-anchors_preset = 3
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -142.0
-offset_top = -64.0
-offset_right = -79.0
-offset_bottom = -16.0
-grow_horizontal = 0
-grow_vertical = 0
-theme_override_colors/font_color = Color(0.15030217, 0.59918314, 6.160736e-06, 1)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 87.0
+offset_top = 288.0
+offset_right = 887.0
+offset_bottom = 458.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_fonts/font = ExtResource("61_7k31n")
-theme_override_font_sizes/font_size = 48
-text = "10"
-horizontal_alignment = 1
-vertical_alignment = 1
+theme_override_font_sizes/font_size = 100
+text = "EXIT"
 
 [node name="shop" type="Area2D" parent="." unique_id=192363175]
 script = ExtResource("62_u8x6f")
@@ -1390,3 +1513,10 @@ shape = SubResource("RectangleShape2D_1rqrj")
 
 [node name="spawn room" type="Marker2D" parent="teleports" unique_id=1061411381]
 position = Vector2(285, 1977)
+
+[node name="gate fee" type="Area2D" parent="." unique_id=379219379]
+script = ExtResource("111_sv85w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="gate fee" unique_id=1912373966]
+position = Vector2(1901, 449)
+shape = SubResource("CircleShape2D_cdr1d")
