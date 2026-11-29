@@ -1,7 +1,8 @@
 # Yard of Despair
 
 A farming game in which you are a young teen grounded by his parents,
-in which you get to know other farmers and expand your farmland!
+in which you get to know other farmers and expand your farmland! You
+can then try to escape by owning 8 emeralds and paying the gate fee!
 
 # Yard of Despair-Why?
 
@@ -163,6 +164,21 @@ reward to ask to the farmer. Oh, and the farmer now got a name: George! There's 
 prize and the starting seeds I didn't change them so that the farmer actually gives them to you. All things I'm going to sort out
 next week bc I'm short of free hours to code. I also added an emerald counter on the HUD so that the player knows how much is left
 before he can free himself from Despair!
+
+Week 6:
+World:
+Added a gems store, a power ups shop, working missions and the ending window that con e accessed by paying 8 emeralds to the gate fee.
+The gem store has emeralds in the shop, which give access to the exit of the game. The power ups are walking speed multiplied by x2.5
+that help you move around the map more quickly and double coins, which gives you double of whatever amount of coins you're given to speed
+up the completing of the game. BE AWARE that the power ups only last the entire game session you're in. I f you close the game window, either
+by saving the game or pressing ALT+F4, you'll need to repurchase the power ups. That's because they're really OP and let you finish the
+game in minutes. The gate fee is a window that is similar to the shop ones activated by the area, but created completely in
+Godot without any textures but the font. Once you pay the fee of 8 emeralds, the ending window pops up and you see a text that either says
+that your parents forgave you and you can return to your home, so the game is completed, or it says that your parents want you back to the
+farm, so the game isn't finished and you need to go back and buy another 8 emeralds to retry escaping the farm. The missions have all their
+individual text for the starting text to the ending text and the crops required and the prizes George gives to you. In the missions, you can
+discover some peculiarites about George adn the map. Fixed the missions from last week bcause the seeds and reward system didn't work properly
+without a resource pack(that was also simplier to implement but didn't come to mind last week).
 
 # Characteristics - Animations
 
@@ -334,6 +350,27 @@ for the missions and the button for accepting and get the prize.
 	-gems row.png (not finished)
 	-seed container pumpkin (edited bc there was a line coloured wrong)
 
+Week 6:
+Done the windows for the gems and power ups shops.
+	-a singular emerald.png
+	-close button unpressed.png
+	-close button pressed.png
+	-gems row.png (finished)
+	-gems store page.png
+	-purchase button unpressed.png
+	-purchase button pressed.png
+	-power ups.png
+	-button pressed.png
+	-button unpressed.png
+	-close button unpressed.png
+	-close button pressed.png
+	-power ups page.png
+	-row clean.png
+	-row double coins.png
+	-row walk fast.png
+	-double coins icon.png
+	-run faster icon.png
+
 # How to run - Requisites
 
 - Download the Godot Engine v4.x so it can run the script and run the game 
@@ -352,10 +389,6 @@ Option 2: Download the .exe
 1. Go to the latest release on the Github repo of the project (the one with the highest release number)
 2. Download the Yard of Despair vX.exe file
 3. Run it on your pc!
-
-!- it is a game in progress, so don't expect it to be perfect, neither complete 
-of the list of things I cited in the description. Follow along the Github project 
-to know when it's done!
 
 # Credits
 
@@ -381,7 +414,3 @@ I used "Block Craft Medium" for my texts and numbers in the game. This is a free
 font that can be used also for my personal project that will be destined to a non-profit
 organization(Hack Club). The font can be downloaded for personal use on:
 https://www.1001fonts.com/block-craft-font.html
-
-# !!warning!!
-
-This game is still in development. It is NOT the finished product.
