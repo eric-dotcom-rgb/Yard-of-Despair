@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cy0q7hafed53v"
-path="res://.godot/imported/wooden floor.png-2f5d56cc3441caaa2afe138cbcc9874c.ctex"
+uid="uid://ckdblcilmu7xf"
+path="res://.godot/imported/fireplace tile 2.2.png-4c269256c52a68e9a8e6d56809ec46b7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/blocks/player's home/wooden floor.png"
-dest_files=["res://.godot/imported/wooden floor.png-2f5d56cc3441caaa2afe138cbcc9874c.ctex"]
+source_file="res://assets/blocks/player's house/fireplace tile 2.2.png"
+dest_files=["res://.godot/imported/fireplace tile 2.2.png-4c269256c52a68e9a8e6d56809ec46b7.ctex"]
 
 [params]
 

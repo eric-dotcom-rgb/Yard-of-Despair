@@ -4,7 +4,7 @@ A farming game in which you are a young teen grounded by his parents,
 in which you get to know other farmers and expand your farmland! You
 can then try to escape by owning 8 emeralds and paying the gate fee!
 
-# Yard of Despair-Why?
+# Yard of Despair - Why?
 
 A world in which you get to farm various crops and expand your land! 
 On the map you can meet other farmers that have lots of adventures to 
@@ -180,6 +180,8 @@ individual text for the starting text to the ending text and the crops required 
 discover some peculiarites about George adn the map. Fixed the missions from last week bcause the seeds and reward system didn't work properly
 without a resource pack(that was also simplier to implement but didn't come to mind last week).
 
+Week 7:
+Added a volume regulator in the settings, 
 # Characteristics - Animations
 
 Week 1:

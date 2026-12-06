@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://blw6gm6p27lpp"
-path="res://.godot/imported/fireplace tile 2.1.png-61a6e3b1a9ac31e8215862db65c8dbb0.ctex"
+uid="uid://b4i8nmf54rer7"
+path="res://.godot/imported/fireplace tile 1.2.png-c6f22c573c6c8bcd740abae1aa750e4a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/blocks/player's home/fireplace tile 2.1.png"
-dest_files=["res://.godot/imported/fireplace tile 2.1.png-61a6e3b1a9ac31e8215862db65c8dbb0.ctex"]
+source_file="res://assets/blocks/player's house/fireplace tile 1.2.png"
+dest_files=["res://.godot/imported/fireplace tile 1.2.png-c6f22c573c6c8bcd740abae1aa750e4a.ctex"]
 
 [params]
 

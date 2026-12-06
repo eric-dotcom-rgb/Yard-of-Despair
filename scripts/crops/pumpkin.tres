@@ -8,7 +8,7 @@
 
 [resource]
 script = ExtResource("1_y8dm6")
-crop_name = "pumpkin"
+crop_name = "Pumpkin"
 seed_icon = ExtResource("1_47q0g")
 harvested_icon = ExtResource("1_dch6m")
 growing_time = 30.0

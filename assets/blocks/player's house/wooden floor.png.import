@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cx6wola3vffji"
-path="res://.godot/imported/cat tile 2.png-773fdccbefc5d272ebb6945f7eedcb57.ctex"
+uid="uid://cy0q7hafed53v"
+path="res://.godot/imported/wooden floor.png-5722acd22575f335fdce3c06a8efb6eb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/blocks/player's home/cat tile 2.png"
-dest_files=["res://.godot/imported/cat tile 2.png-773fdccbefc5d272ebb6945f7eedcb57.ctex"]
+source_file="res://assets/blocks/player's house/wooden floor.png"
+dest_files=["res://.godot/imported/wooden floor.png-5722acd22575f335fdce3c06a8efb6eb.ctex"]
 
 [params]
 

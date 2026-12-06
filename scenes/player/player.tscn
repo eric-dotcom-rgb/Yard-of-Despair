@@ -250,6 +250,7 @@ hframes = 8
 vframes = 5
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1023928066]
+position = Vector2(0, -5)
 shape = SubResource("CircleShape2D_05sxq")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1978735712]

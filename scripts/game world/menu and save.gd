@@ -1,5 +1,7 @@
 extends CanvasLayer
 
+const SETTINGS_PATH = "user://settings.cfg"
+@onready var volume_slider: HSlider = $volume/slider
 @onready var resume: Button = $"centercontainer/menu buttons/resume"
 @onready var new_game: Button = $"centercontainer/menu buttons/new game"
 @onready var exit: Button = $"centercontainer/menu buttons/exit"
@@ -15,10 +17,20 @@ func _ready() -> void:
 	confirmation_dialog.confirmed.connect(_on_exit_confirmed)
 	var config = ConfigFile.new()
 	
-	if config.load(SAVE_PATH) == OK:   #controlla se sul pc ce un gioco salvato, senno non mostra tasto resume
+	if config.load(SAVE_PATH) == OK:   # controlla se sul pc c'è un gioco salvato
 		resume.visible = true
 	else:
 		resume.visible = false
+	
+	var settings = ConfigFile.new()
+	var saved_vol: float = 1.0
+	
+	if settings.load(SETTINGS_PATH) == OK:
+		saved_vol = settings.get_value("audio", "master_volume", 1.0)
+	
+	volume_slider.value = saved_vol
+	_on_volume_changed(saved_vol)
+	volume_slider.value_changed.connect(_on_volume_changed)
 
 #vede che tasti premi
 func _unhandled_input(event: InputEvent) -> void:
@@ -87,7 +99,24 @@ func _on_exit_pressed() -> void:
 #confermando exit chiude tutto
 func _on_exit_confirmed() -> void:
 	get_tree().quit()
+
+func _on_volume_changed(value: float) -> void:
+	AudioServer.set_bus_volume_db(0, linear_to_db(value))	#converte il valore lineare (0.0 - 1.0) in decibel reali per l'orecchio umano
+	AudioServer.set_bus_mute(0, value <= 0.01)
 	
+	var settings = ConfigFile.new()
+	
+	settings.load(SETTINGS_PATH)
+	settings.set_value("audio", "master_volume", value)
+	settings.save(SETTINGS_PATH)
+
+#per salvare il game se si chiude da x di windows
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_WM_CLOSE_REQUEST:
+		if get_tree().current_scene.name == "world":
+			save_game()
+		get_tree().quit()
+
 
 
 
@@ -106,6 +135,13 @@ func save_game():
 	
 	if player:
 		config.set_value("player", "position", player.global_position)
+	
+	#telecamera
+	var cam = player.get_node_or_null("Camera2D") if player else null
+	
+	if cam:
+		config.set_value("player", "cam_locked", cam.top_level)
+		config.set_value("player", "cam_pos", cam.global_position)
 	
 	#tile modificati
 	var dirt_layer = get_tree().current_scene.get_node_or_null("tiles/dirt")
@@ -175,6 +211,18 @@ func load_game():
 	
 	if player:
 		player.global_position = config.get_value("player", "position", player.global_position)
+	
+	#ripristina telecamera in base a posiz salvata
+	var cam = player.get_node_or_null("Camera2D") if player else null
+	
+	if cam:
+		var is_locked: bool = config.get_value("player", "cam_locked", false)
+		cam.top_level = is_locked
+		if is_locked:
+			cam.global_position = config.get_value("player", "cam_pos", cam.global_position)
+		else:
+			cam.position = Vector2.ZERO
+
 	
 	#tile modificati
 	var dirt_layer = get_tree().current_scene.get_node_or_null("tiles/dirt")

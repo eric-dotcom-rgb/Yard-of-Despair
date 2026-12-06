@@ -8,7 +8,7 @@
 
 [resource]
 script = ExtResource("1_qqcsk")
-crop_name = "hotchilipeppers"
+crop_name = "Hot Chili Pepper"
 seed_icon = ExtResource("1_v57l6")
 harvested_icon = ExtResource("1_0wmnv")
 growing_time = 7.0
