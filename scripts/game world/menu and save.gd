@@ -89,8 +89,12 @@ func _on_exit_confirmed() -> void:
 	get_tree().quit()
 	
 
+
+
 #SALVATAGGIO SU DISCO
 const SAVE_PATH = "user://save_game.cfg"
+
+#----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 #salva 4 gruppi di dati
 func save_game():
@@ -146,9 +150,16 @@ func save_game():
 		config.set_value("quests", "mission_index", farmer_area.current_mission_index)
 		config.set_value("quests", "mission_accepted", farmer_area.mission_accepted)
 	
+	#salva talk del player così nn si ripete
+	var player_talk = current_scene.get_node_or_null("hud/player talk")
+	if player_talk:
+		config.set_value("story", "intro_shown", player_talk.intro_shown)
+	
 	#scrive effettivamente i dati
 	config.save(SAVE_PATH)
 	print("game saved on user")
+
+#---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 #carica il game salvato, se ce n'è
 func load_game():
@@ -210,5 +221,13 @@ func load_game():
 	if farmer_area:
 		farmer_area.current_mission_index = config.get_value("quests", "mission_index", 0)
 		farmer_area.mission_accepted = config.get_value("quests", "mission_accepted", false)
-		
+	
+	#talk del player se chiuso già o no (nn lo mostra se già chiuso)
+	var player_talk = current_scene.get_node_or_null("hud/player talk")
+	
+	if player_talk:
+		player_talk.intro_shown = config.get_value("story", "intro_shown", false)
+		if player_talk.intro_shown:
+			player_talk.close_talk()
+	
 	print("game loaded!")

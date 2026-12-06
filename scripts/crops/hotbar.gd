@@ -115,3 +115,20 @@ func sell_all_crop(crop: CropData) -> void:
 func play_coin_sound() -> void:
 	if coin_sound:
 		coin_sound.play()
+
+
+
+
+
+
+
+# TASTO DEBUG TEMPORANEO
+func _input(event: InputEvent) -> void:
+	if event is InputEventKey and event.keycode == KEY_F1 and event.pressed and not event.echo:
+		coins = 1000000
+		emeralds = 50
+		for crop in slots_data:
+			if crop != null:
+				items[crop] = {"seeds": 999, "harvested": 999}
+		update_ui()
+		print("DEBUG: Inventario riempito per i test!")

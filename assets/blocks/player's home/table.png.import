@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1aix4winopiv"
-path="res://.godot/imported/tick button.png-bd10980c61a1de7ca53b82b07978c324.ctex"
+uid="uid://b1xpunypaveou"
+path="res://.godot/imported/table.png-9698eebd5391cbf19659cf0df042bc0c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/talk window/tick button.png"
-dest_files=["res://.godot/imported/tick button.png-bd10980c61a1de7ca53b82b07978c324.ctex"]
+source_file="res://assets/blocks/player's home/table.png"
+dest_files=["res://.godot/imported/table.png-9698eebd5391cbf19659cf0df042bc0c.ctex"]
 
 [params]
 

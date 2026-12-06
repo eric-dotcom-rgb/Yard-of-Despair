@@ -110,6 +110,10 @@
 [ext_resource type="Script" uid="uid://bld0o6knn4ckw" path="res://scripts/power ups/PowerUpData.gd" id="96_gsk7n"]
 [ext_resource type="Resource" uid="uid://b76pypngi1pnd" path="res://scripts/power ups/double coins.tres" id="97_0wibu"]
 [ext_resource type="Resource" uid="uid://byifkqo8h0trn" path="res://scripts/power ups/walk faster.tres" id="98_ainw2"]
+[ext_resource type="Texture2D" uid="uid://drsbop447mvx1" path="res://assets/talk window/talk square.png" id="99_3wpjt"]
+[ext_resource type="Script" uid="uid://bagc0kq74t5th" path="res://scenes/game world/player_talk.gd" id="100_cfrk0"]
+[ext_resource type="Texture2D" uid="uid://un7xtq85h53j" path="res://assets/talk window/tick button unpressed.png" id="101_db50f"]
+[ext_resource type="Texture2D" uid="uid://chl57kiyt4ecx" path="res://assets/talk window/tick button pressed.png" id="102_xnb3r"]
 [ext_resource type="Script" uid="uid://bj7cpqs7nt7hm" path="res://scripts/gate fee/gate_fee.gd" id="111_sv85w"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_58xmm"]
@@ -1117,15 +1121,25 @@ offset_bottom = 1039.0
 texture = ExtResource("77_eexqo")
 stretch_mode = 4
 
+[node name="Name" type="Label" parent="hud/Mission" unique_id=808032411]
+layout_mode = 0
+offset_left = 68.0
+offset_top = 32.0
+offset_right = 197.0
+offset_bottom = 76.0
+theme_override_colors/font_color = Color(0.45882353, 0.6509804, 0.2901961, 1)
+theme_override_fonts/font = ExtResource("61_7k31n")
+theme_override_font_sizes/font_size = 43
+text = "George"
+
 [node name="Title" type="Label" parent="hud/Mission" unique_id=1691630412]
 layout_mode = 1
-offset_left = 44.0
-offset_top = 29.0
-offset_right = 424.0
-offset_bottom = 83.0
+offset_left = 296.0
+offset_top = 38.0
+offset_right = 444.0
+offset_bottom = 69.0
 theme_override_fonts/font = ExtResource("61_7k31n")
-theme_override_font_sizes/font_size = 35
-text = "10"
+theme_override_font_sizes/font_size = 24
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -1453,6 +1467,83 @@ grow_vertical = 2
 theme_override_fonts/font = ExtResource("61_7k31n")
 theme_override_font_sizes/font_size = 100
 text = "EXIT"
+
+[node name="player talk" type="TextureRect" parent="hud" unique_id=1867920492]
+visible = false
+custom_minimum_size = Vector2(600, 240)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -294.0
+offset_top = 116.0
+offset_right = 306.0
+offset_bottom = 356.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("99_3wpjt")
+script = ExtResource("100_cfrk0")
+
+[node name="name" type="Label" parent="hud/player talk" unique_id=785259808]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -159.0
+offset_top = -104.0
+offset_right = 124.0
+offset_bottom = -80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.45882353, 0.6509804, 0.2901961, 1)
+theme_override_fonts/font = ExtResource("61_7k31n")
+theme_override_font_sizes/font_size = 22
+text = "Lemon (Player)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="text" type="Label" parent="hud/player talk" unique_id=2006702181]
+custom_minimum_size = Vector2(400, 160)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -242.0
+offset_top = -66.0
+offset_right = 240.0
+offset_bottom = 94.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("61_7k31n")
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="tick button" type="TextureButton" parent="hud/player talk" unique_id=360466064]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 175.0
+offset_top = -110.0
+offset_right = 209.0
+offset_bottom = -75.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("101_db50f")
+texture_pressed = ExtResource("102_xnb3r")
+texture_hover = ExtResource("101_db50f")
+texture_disabled = ExtResource("101_db50f")
+texture_focused = ExtResource("101_db50f")
+stretch_mode = 5
 
 [node name="shop" type="Area2D" parent="." unique_id=192363175]
 script = ExtResource("62_u8x6f")

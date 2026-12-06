@@ -142,5 +142,12 @@ func _on_button_pressed() -> void:
 		current_mission_index += 1
 		mission_accepted = false
 		mission.visible = false
+		if current_mission_index >= quests.size():
+			var player_talk = $"../../hud/player talk"
+			
+			if player_talk:
+				player_talk.show_talk("*pant pant* FINALLY I finished all George's missions! Ok, now that I've got access to the shop, the market and the gems store I can try my escape from this crappy farm...but first, I need to earn some sweet money from the crop I'll grow!")
 	else:
 		mission.visible = false
+		
+	
