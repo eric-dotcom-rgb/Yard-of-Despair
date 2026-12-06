@@ -181,7 +181,10 @@ discover some peculiarites about George adn the map. Fixed the missions from las
 without a resource pack(that was also simplier to implement but didn't come to mind last week).
 
 Week 7:
-Added a volume regulator in the settings, 
+Added a volume regulator in the pause menu, the overlay texts for indicating amounts of crops and seeds and coins being moved in the inventory,
+overlay text for the current slot selected in the hotbar, saving system when you close the game by the x on the window instead of the exit button,
+the house with furniture and the talk feature where you can learn more about the game and Lemon, the teenager itself!
+
 # Characteristics - Animations
 
 Week 1:
@@ -208,6 +211,9 @@ the crop. When the player sells the crop, it makes a coin sound, and when it sel
 
 Week 5:
 Done animated tiles for the tile in theme for this weeks theme posted on announcements-terra on Slack.
+
+Week 7:
+Done animated tiles for the player's house.
 
 # Characteristics - Pixel Art
 
@@ -372,6 +378,26 @@ Done the windows for the gems and power ups shops.
 	-row walk fast.png
 	-double coins icon.png
 	-run faster icon.png
+
+Week 7:
+Done assets for the talk feature and the assets for the house.
+	-talk square.png
+	-cat tile 1.png
+	-cat tile 2.png
+	-cat tile 3.png
+	-fireplace tile 1.1.png
+	-fireplace tile 1.2.png
+	-fireplace tile 1.3.png
+	-fireplace tile 2.1.png
+	-fireplace tile 2.2.png
+	-fireplace tile 2.3.png
+	-table.png
+	-wooden floor.png
+	-tick button pressed.png
+	-tick button unpressed.png
+	-cat spritesheet.png
+	-fireplace tile 1 spritesheet.png
+	-fireplace tile 2 spritesheet.png
 
 # How to run - Requisites
 
