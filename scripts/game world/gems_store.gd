@@ -55,8 +55,8 @@ func build_gem_rows() -> void:
 		
 
 func _on_purchase_pressed(pack: GemPackData) -> void:
-		if hotbar.coins >= pack.coin_cost:
-			hotbar.coins -= pack.coin_cost
+		if hotbar.coins >= pack.emerald_price:
+			hotbar.coins -= pack.emerald_price
 			hotbar.emeralds += pack.emerald_amount
 			hotbar.play_coin_sound()
 			hotbar.update_ui()
